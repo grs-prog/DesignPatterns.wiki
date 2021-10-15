@@ -1,7 +1,6 @@
----
-author: Gopiram Sharma
-client: ASP.NET
-Purpose: playing with design patterns
-languages:
-  - csharp  
----
+
+> Author: Gopiram Sharma
+> Client: ASP.NET
+> Purpose: playing with design patterns
+> Languages: CSharp  
+
